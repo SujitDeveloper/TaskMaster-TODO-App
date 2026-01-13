@@ -1,0 +1,6 @@
+@ResignationAPI_HostAddress = http://localhost:5260
+
+GET {{ResignationAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
